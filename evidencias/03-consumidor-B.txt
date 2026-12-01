@@ -1,0 +1,14 @@
+$ python consumidor.py   # terminal B
+16:02:40 27828 consumidor ouvindo http://localhost:9324/000000000000/guias
+16:02:43 27828 guia G-R-002 H-Recife
+16:02:43 27828 guia G-R-004 H-Recife
+16:02:43 27828 guia G-R-006 H-Recife
+16:02:43 27828 guia G-R-008 H-Recife
+16:02:43 27828 guia G-R-010 H-Recife
+16:02:43 27828 guia G-R-012 H-Recife
+16:02:44 27828 guia G-R-014 H-Recife
+16:02:44 27828 guia G-R-016 H-Recife
+16:02:44 27828 guia G-R-018 H-Recife
+16:02:44 27828 guia G-R-020 H-Recife
+16:03:14 27828 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '3'}
+(Ctrl+C: consumidor encerrado)

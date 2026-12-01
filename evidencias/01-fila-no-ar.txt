@@ -1,0 +1,8 @@
+$ docker run --rm -p 9324:9324 softwaremill/elasticmq-native
+$ docker ps
+IMAGE                           STATUS         PORTS
+softwaremill/elasticmq-native   Up 3 seconds   0.0.0.0:9324->9324/tcp, [::]:9324->9324/tcp
+
+$ python criar_fila.py
+Fila: http://localhost:9324/000000000000/guias
+{'ApproximateNumberOfMessagesDelayed': '0', 'VisibilityTimeout': '15', 'ApproximateNumberOfMessagesNotVisible': '0', 'LastModifiedTimestamp': '1796151758', 'QueueArn': 'arn:aws:sqs:elasticmq:000000000000:guias', 'CreatedTimestamp': '1796151758', 'ApproximateNumberOfMessages': '0', 'ReceiveMessageWaitTimeSeconds': '0', 'DelaySeconds': '0'}
