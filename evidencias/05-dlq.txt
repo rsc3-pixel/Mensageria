@@ -1,0 +1,38 @@
+$ python criar_fila.py --dlq
+DLQ: http://localhost:9324/000000000000/guias-dlq
+Fila: http://localhost:9324/000000000000/guias
+
+$ python consumidor.py
+16:13:51 38452 consumidor ouvindo http://localhost:9324/000000000000/guias
+16:13:53 38452 guia G-R-001 H-Recife
+16:13:53 38452 guia G-R-002 H-Recife
+16:13:53 38452 guia G-R-003 H-Recife
+16:13:53 38452 guia G-R-004 H-Recife
+16:13:53 38452 guia G-R-005 H-Recife
+16:13:53 38452 guia G-R-006 H-Recife
+16:13:53 38452 guia G-R-007 H-Recife
+16:13:53 38452 guia G-R-008 H-Recife
+16:13:53 38452 guia G-R-009 H-Recife
+16:13:53 38452 guia G-R-010 H-Recife
+16:13:53 38452 guia G-R-011 H-Recife
+16:13:53 38452 guia G-R-012 H-Recife
+16:13:53 38452 guia G-R-013 H-Recife
+16:13:53 38452 guia G-R-014 H-Recife
+16:13:53 38452 guia G-R-015 H-Recife
+16:13:54 38452 guia G-R-016 H-Recife
+16:13:54 38452 guia G-R-017 H-Recife
+16:13:54 38452 guia G-R-018 H-Recife
+16:13:54 38452 guia G-R-019 H-Recife
+16:13:54 38452 guia G-R-020 H-Recife
+16:13:54 38452 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '1'}
+16:14:09 38452 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '2'}
+16:14:24 38452 falhou; volta para a fila: mensagem sem requisicaoId {'ApproximateReceiveCount': '3'}
+(Ctrl+C: consumidor encerrado; nenhuma 4a tentativa em 20 s)
+
+$ python produtor.py
+21 mensagens enviadas
+
+$ consulta: mensagens em cada fila
+guias | visiveis: 0 | em processamento: 0
+guias-dlq | visiveis: 1 | em processamento: 0
+corpo na DLQ: {"hospital": "H-Recife"}

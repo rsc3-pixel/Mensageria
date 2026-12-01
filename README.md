@@ -53,7 +53,7 @@ As 20 guias são geradas e a mensagem inválida reaparece a cada ~15 s com `Appr
 
 **4. Dois consumidores:** pare tudo (Ctrl+C), reinicie o ElasticMQ, rode `python criar_fila.py`, abra dois terminais com `python consumidor.py` (cada um mostra o seu PID) e rode `python produtor.py` num terceiro.
 
-**Opcional: DLQ.** Com o ElasticMQ recém-iniciado, rode `python criar_fila.py --dlq`. Depois de 3 recebimentos sem sucesso (`maxReceiveCount=3`), a mensagem inválida sai de `guias` e vai para `guias-dlq`.
+**Opcional: DLQ.** Com o ElasticMQ recém-iniciado, rode `python criar_fila.py --dlq`. Depois de 3 recebimentos sem sucesso (`maxReceiveCount=3`), a mensagem inválida sai de `guias` e vai para `guias-dlq`. Saída em [`evidencias/05-dlq.txt`](evidencias/05-dlq.txt).
 
 **Caminho B (SQS real), se quiser:** `SQS_ENDPOINT="" AWS_DEFAULT_REGION=<região> python consumidor.py`, com as credenciais configuradas via `aws configure` (nunca no código).
 
